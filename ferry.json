@@ -1,0 +1,23 @@
+{
+  "ports": "intervention/image-laravel",
+  "parity": "partial",
+  "missing": [
+    "Text and fonts (text())",
+    "Drawing: pixels, rectangles, ellipses, circles, polygons, lines, Bezier curves (draw*)",
+    "trim()",
+    "reduceColors()",
+    "fillTransparentAreas()",
+    "Animations: sliceAnimation() and creating animated images",
+    "Resolution (resolution(), setResolution())",
+    "ICC profiles (profile(), setProfile(), removeProfile())",
+    "Colorspaces (setColorspace(): CMYK, HSL, ...)",
+    "Color picking and extraction (colorsAt(), colors())",
+    "Custom modifiers and analyzers (modify(), analyze())",
+    "decodeStream() and decodeHttpResponse()",
+    "Named colors and cmyk(), hsl(), hsv(), oklab(), oklch() color strings",
+    "16-bit per channel images (reduced to 8-bit)",
+    "Lossy WebP encoding (quality is ignored, WebP is always lossless)",
+    "AVIF decoding",
+    "Interlaced and indexed PNG, interlaced GIF and TIFF quality encoder options"
+  ]
+}
